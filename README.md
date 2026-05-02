@@ -1,5 +1,5 @@
 # MSDCW Street Block Modified
-代码来源自文章：
+代码来源自文章：   
 Tang, J., Xu, L., Yu, H. et al. A dataset of multi-level street-block divisions of 985 cities worldwide. Sci Data 12, 456 (2025). https://doi.org/10.1038/s41597-025-04704-7
 
 基于行政区边界与道路网数据的街区块提取脚本。项目当前核心脚本为 `MSDCW_Street_Block_Modified.py`，会读取 Shapefile 格式的行政区与道路数据，按道路等级生成 1-5 级街区块，并将结果输出为 ESRI Shapefile。
